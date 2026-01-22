@@ -1,0 +1,13 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+
+background-color: #EAEDED;
+}
+a {
+text-decoration: none;
+color: inherit;
+}
+button {
+cursor: pointer;
+}
